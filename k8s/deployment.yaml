@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: daprdotnetjobapidemo
+  labels:
+    app: daprdotnetjobapidemo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: daprdotnetjobapidemo
+  template:
+    metadata:
+      labels:
+        app: daprdotnetjobapidemo
+      annotations:
+        dapr.io/enabled: "true"
+        dapr.io/app-id: "daprdotnetjobapidemo"
+        dapr.io/app-port: "5000"
+        dapr.io/log-level: debug
+    spec:
+      containers:
+      - name: daprdotnetjobapidemo
+        image: yourimage
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 5000
