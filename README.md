@@ -18,7 +18,6 @@ This demo shows how to:
 ## NuGet Packages
 
 This demo requires the following packages:
-- `Dapr.Client` v1.15.3 - Contains `DaprJobSchedule` and related types
 - `Dapr.Jobs` v1.15.3 - Contains Jobs API extensions
 
 **Note**: The Jobs API is in **Alpha stage** in Dapr 1.15.3. Some methods like `DeleteJobAsync` are marked as obsolete and may change in future versions.
